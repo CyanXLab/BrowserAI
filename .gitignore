@@ -1,0 +1,157 @@
+# BrowserAI 忽略文件配置
+
+# ============================================
+# 运行时数据（不纳入版本控制）
+# ============================================
+
+# 浏览器数据目录（包含 Cookie、历史记录等隐私数据）
+browser_data/
+browser_data/**/*
+!browser_data/.gitkeep
+
+# 浏览器临时文件
+*.pma
+*.bdic
+*.db-journal
+*.wal
+*.log
+*.LOG
+
+# 浏览器缓存
+Cache/
+**/Cache/**
+Code Cache/
+**/Code Cache/**
+ShaderCache/
+**/ShaderCache/**
+GrShaderCache/
+**/GrShaderCache/**
+GraphiteDawnCache/
+**/GraphiteDawnCache/**
+DawnWebGPUCache/
+**/DawnWebGPUCache/**
+blob_storage/
+**/blob_storage/**
+
+# 浏览器数据库
+*.db
+*.sqlite
+*.sqlite-journal
+DIPS
+DIPS-wal
+Web Data
+Web Data-journal
+History
+History-journal
+Favicons
+Favicons-journal
+Login Data
+Login Data-journal
+Login Data For Account
+Login Data For Account-journal
+Cookies
+Cookies-journal
+
+# 浏览器配置文件
+Preferences
+Secure Preferences
+Last Browser
+Last Version
+FirstLaunchAfterInstallation
+
+# ============================================
+# Python 运行时
+# ============================================
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv/
+
+# IDE 配置
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ============================================
+# 环境变量和配置
+# ============================================
+
+# .env 文件（但保留示例文件）
+.env
+!.env.example
+
+# 密钥和证书
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# ============================================
+# 日志和临时文件
+# ============================================
+
+# 日志文件
+*.log
+logs/
+.log/
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# 截图和输出文件
+screenshot.png
+*.png
+*.jpg
+*.jpeg
+!docs/**/*.png
+!docs/**/*.jpg
+
+# ============================================
+# 构建和发布
+# ============================================
+
+# 构建输出
+dist/
+build/
+*.egg-info/
+
+# 压缩包
+*.zip
+*.tar.gz
+*.rar
+
+# ============================================
+# 其他
+# ============================================
+
+# 对话历史
+.browserai_history
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 测试和覆盖率
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
